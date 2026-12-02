@@ -1,0 +1,61 @@
+{
+  "checkedAt": "2026-12-02",
+  "index": "https://whsd.ru/dokumentyi,-svyazannyie-s-platnyim-proezdom-po-zsd",
+  "files": [
+    {
+      "file": "base-2026-01-17.pdf",
+      "url": "https://whsd.ru/assets/disclosure/70/92-1.pdf",
+      "sha256": "bddd7e7e50b9fd7cccac25a2afadeec48c721ff2dbd04f4e83b0642b855ba857"
+    },
+    {
+      "file": "base-2026-12-05.pdf",
+      "url": "https://whsd.ru/assets/disclosure/70/Pr1_27112026_2.pdf",
+      "sha256": "c8a11794b48899ac540d30e2a638ac03a80929e5bd0b225cf72f6233557604b7"
+    },
+    {
+      "file": "options-2026-01-17.pdf",
+      "url": "https://whsd.ru/assets/disclosure/70/92-2.pdf",
+      "sha256": "9b688c577886cfb3f631d6a28c8956eff8d0223b047050fb03de410ead51331a"
+    },
+    {
+      "file": "seasonal-program-2026-12-05.pdf",
+      "url": "https://whsd.ru/assets/disclosure/70/Pr1_27112026_3.pdf",
+      "sha256": "8a23de9fb746c88818e731dadbd81d0c135b6b377cef06b607981678b752f08b"
+    },
+    {
+      "file": "shkipersky-2026-01-17.pdf",
+      "url": "https://whsd.ru/assets/disclosure/70/95-1.pdf",
+      "sha256": "eb9c8628b0fb19ab077d59443acb8dadf0e3132031b129dff7bcee62ccbe73c1"
+    },
+    {
+      "file": "shkipersky-2026-12-05.pdf",
+      "url": "https://whsd.ru/assets/disclosure/70/Pr1_27112026_6.pdf",
+      "sha256": "ef42b654654ddba121349c8bd684c6bcbfdfc9c4022d4f1a5bd38bf6aca16008"
+    },
+    {
+      "file": "shuvalov-2026-01-17.pdf",
+      "url": "https://whsd.ru/assets/disclosure/70/94-1.pdf",
+      "sha256": "d3174b5080d3492f1621c184a897951af066435bd73bbfdfa6dad3c0333aed4b"
+    },
+    {
+      "file": "shuvalov-2026-12-05.pdf",
+      "url": "https://whsd.ru/assets/disclosure/70/Pr1_27112026_5.pdf",
+      "sha256": "5ca4d8d68c253ba0ef75750ced6695443ea2bb7b1691be9fb7da09b2ddc17b9f"
+    },
+    {
+      "file": "rules-2026-10-01.pdf",
+      "url": "https://whsd.ru/assets/disclosure/70/Pravila0926.pdf",
+      "sha256": "659346fb36a6cccb022d5fb61ee5396b82d62b6bbacdac023fe20447192d3bd2"
+    },
+    {
+      "file": "rules-amendment-2026-12-05.pdf",
+      "url": "https://whsd.ru/assets/disclosure/70/Pr1_27112026_4.pdf",
+      "sha256": "5ed45de8fb0ae2cb675a1e184961ef56294cfee242fbc3f17128055b7ac84e8d"
+    },
+    {
+      "file": "rules-amendment-2026-01-17.pdf",
+      "url": "https://whsd.ru/assets/disclosure/70/93-1.pdf",
+      "sha256": "9f41022d7cdb432e59e18625d948d493451e4061e5193c22dcdb9fe2383dce47"
+    }
+  ]
+}
